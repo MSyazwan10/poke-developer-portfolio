@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Contact Muhammad Syazwan for engineering, data analytics, and web development opportunities.">
+  <title>Poké-Developer Portfolio | Gym Battle</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-container">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">&#9678;</span>
+        <span class="brand-title">Poké-Developer</span>
+      </div>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="projects.html" class="nav-link">Party (Certifications)</a></li>
+          <li><a href="contact.html" class="nav-link active" aria-current="page">Gym Battle (Contact)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="content-wrapper contact-layout" tabindex="-1">
+
+    <section class="card form-section" aria-labelledby="form-heading">
+      <h1 id="form-heading" class="card-title">Challenge the Gym Leader</h1>
+      <p class="section-desc">Submit your message below to initiate an engineering collaboration, schedule an interview,
+        or discuss technical roles.</p>
+
+      <form action="#" method="post" class="accessible-form" novalidate id="contact-form">
+
+        <div class="form-group">
+          <label for="challenger-name" class="form-label">
+            Challenger Name <span class="required" aria-hidden="true">*</span>
+          </label>
+          <input type="text" id="challenger-name" name="challenger_name" class="form-input" required
+            aria-required="true" placeholder="e.g., Hiring Manager or Project Lead">
+          <span class="error-feedback" id="name-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="challenger-email" class="form-label">
+            Email Address <span class="required" aria-hidden="true">*</span>
+          </label>
+          <input type="email" id="challenger-email" name="challenger_email" class="form-input" required
+            aria-required="true" placeholder="recruiter@company.com">
+          <span class="error-feedback" id="email-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="challenge-type" class="form-label">Opportunity / Challenge Category</label>
+          <select id="challenge-type" name="challenge_type" class="form-select">
+            <option value="data-analytics">Data Analytics &amp; Visualization Role</option>
+            <option value="machine-learning">Machine Learning &amp; AI Prompt Engineering</option>
+            <option value="process-engineering">Chemical Process &amp; Plant Operations</option>
+            <option value="web-development">Accessible Front-End Web Development</option>
+            <option value="general">General Professional Inquiry</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="battle-message" class="form-label">
+            Project Scope or Message <span class="required" aria-hidden="true">*</span>
+          </label>
+          <textarea id="battle-message" name="battle_message" rows="5" class="form-textarea" required
+            aria-required="true"
+            placeholder="Outline your project scope, job opening, or challenge specifications..."></textarea>
+          <span class="error-feedback" id="message-error" aria-live="polite"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-submit">
+          <span>Issue Gym Challenge</span> &rarr;
+        </button>
+      </form>
+      <div id="form-feedback" class="form-status" role="status" aria-live="polite"></div>
+    </section>
+
+    <!-- Sidebar Aside with verified contact credentials from your resume -->
+    <aside class="card sidebar-aside" aria-labelledby="aside-heading">
+      <h2 id="aside-heading" class="aside-title">Trainer Headquarters</h2>
+
+      <div class="aside-block">
+        <h3 class="aside-sub">Location &amp; Timezone</h3>
+        <p>Sungai Petani, Kedah, Malaysia (GMT+8)</p>
+        <p>Open to on-site, hybrid, or remote opportunities.</p>
+      </div>
+
+      <div class="aside-block">
+        <h3 class="aside-sub">Direct Channels</h3>
+        <p><strong>Email:</strong> muhammadsyazwanbinabuseman999@gmail.com</p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/muhammad-syazwan-bin-abu-seman-b47010369"
+            target="_blank" rel="noopener noreferrer">Syazwan's Profile</a></p>
+      </div>
+
+      <div class="aside-block">
+        <h3 class="aside-sub">Education &amp; Honors</h3>
+        <p>B.Eng (Hons) Chemical Engineering &bull; UniMAP</p>
+        <p>CGPA: 3.39 / 4.00 &bull; Dean's List (Semesters 1, 3, 7)</p>
+      </div>
+
+      <div class="aside-block badge-badge-box">
+        <h3 class="aside-sub">Current Status</h3>
+        <p class="status-callout">&#10003; Actively reviewing entry-level engineering &amp; data-driven opportunities!
+        </p>
+      </div>
+    </aside>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p>&copy; 2026 Muhammad Syazwan Bin Abu Seman. All rights reserved.</p>
+      <p class="footer-validation">Coded from Scratch &bull; Validated HTML5 &bull; Accessible Design</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
